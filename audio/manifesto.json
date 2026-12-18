@@ -1,0 +1,243 @@
+{
+ "efeitos": {
+  "arremesso": {
+   "arq": "fx_arremesso.mp3",
+   "casa": 0.6,
+   "n": 3,
+   "dur": [
+    0.45,
+    0.5,
+    0.5
+   ]
+  },
+  "boia": {
+   "arq": "fx_boia.mp3",
+   "casa": 0.5,
+   "n": 1,
+   "dur": [
+    0.45
+   ]
+  },
+  "peixe_agua": {
+   "arq": "fx_peixe_agua.mp3",
+   "casa": 1.2,
+   "n": 3,
+   "dur": [
+    1.1,
+    1.1,
+    1.1
+   ]
+  },
+  "splash": {
+   "arq": "fx_splash.mp3",
+   "casa": 2.2,
+   "n": 3,
+   "dur": [
+    2.0,
+    2.1,
+    1.9
+   ]
+  },
+  "peixe_debate": {
+   "arq": "fx_peixe_debate.mp3",
+   "casa": 0.7,
+   "n": 3,
+   "dur": [
+    0.6,
+    0.6,
+    0.6
+   ]
+  },
+  "passo_grama": {
+   "arq": "fx_passo_grama.mp3",
+   "casa": 0.32,
+   "n": 6,
+   "dur": [
+    0.3,
+    0.3,
+    0.3,
+    0.3,
+    0.3,
+    0.3
+   ]
+  },
+  "passo_areia": {
+   "arq": "fx_passo_areia.mp3",
+   "casa": 0.32,
+   "n": 6,
+   "dur": [
+    0.3,
+    0.3,
+    0.3,
+    0.3,
+    0.3,
+    0.3
+   ]
+  },
+  "passo_madeira": {
+   "arq": "fx_passo_madeira.mp3",
+   "casa": 0.32,
+   "n": 6,
+   "dur": [
+    0.3,
+    0.3,
+    0.3,
+    0.3,
+    0.3,
+    0.3
+   ]
+  },
+  "recolher": {
+   "arq": "fx_recolher.mp3",
+   "casa": 0.6,
+   "n": 1,
+   "dur": [
+    0.55
+   ]
+  },
+  "grilos": {
+   "arq": "fx_grilos.mp3",
+   "casa": 1.4,
+   "n": 1,
+   "dur": [
+    1.35
+   ]
+  },
+  "passaros_lago": {
+   "arq": "fx_passaros_lago.mp3",
+   "casa": 1.0,
+   "n": 6,
+   "dur": [
+    0.95,
+    0.95,
+    0.75,
+    0.4,
+    0.5,
+    0.6
+   ]
+  },
+  "sapo": {
+   "arq": "fx_sapo.mp3",
+   "casa": 1.4,
+   "n": 3,
+   "dur": [
+    0.95,
+    1.3,
+    0.35
+   ]
+  },
+  "pato": {
+   "arq": "fx_pato.mp3",
+   "casa": 0.5,
+   "n": 1,
+   "dur": [
+    0.45
+   ]
+  },
+  "madeira_range": {
+   "arq": "fx_madeira_range.mp3",
+   "casa": 0.9,
+   "n": 1,
+   "dur": [
+    0.88
+   ]
+  },
+  "gaivota": {
+   "arq": "fx_gaivota.mp3",
+   "casa": 0.9,
+   "n": 4,
+   "dur": [
+    0.85,
+    0.75,
+    0.78,
+    0.85
+   ]
+  },
+  "aves_rio": {
+   "arq": "fx_aves_rio.mp3",
+   "casa": 1.0,
+   "n": 6,
+   "dur": [
+    0.4,
+    0.45,
+    0.6,
+    0.85,
+    0.95,
+    0.85
+   ]
+  },
+  "jacare": {
+   "arq": "fx_jacare.mp3",
+   "casa": 3.6,
+   "n": 1,
+   "dur": [
+    3.5
+   ]
+  },
+  "baleia": {
+   "arq": "fx_baleia.mp3",
+   "casa": 4.9,
+   "n": 1,
+   "dur": [
+    4.8
+   ]
+  }
+ },
+ "ambientes": {
+  "amb_vento": {
+   "arq": "amb_vento.mp3",
+   "ini": 0.1,
+   "fim": 30.1
+  },
+  "amb_lago_margem": {
+   "arq": "amb_lago_margem.mp3",
+   "ini": 0.1,
+   "fim": 25.1
+  },
+  "amb_cachoeira": {
+   "arq": "amb_cachoeira.mp3",
+   "ini": 0.1,
+   "fim": 20.1
+  },
+  "amb_molinete": {
+   "arq": "amb_molinete.mp3",
+   "ini": 0.1,
+   "fim": 4.1
+  },
+  "amb_friccao": {
+   "arq": "amb_friccao.mp3",
+   "ini": 0.1,
+   "fim": 3.1
+  },
+  "amb_rio_floresta": {
+   "arq": "amb_rio_floresta.mp3",
+   "ini": 0.1,
+   "fim": 40.1
+  },
+  "amb_rio_agua": {
+   "arq": "amb_rio_agua.mp3",
+   "ini": 0.1,
+   "fim": 30.1
+  },
+  "amb_rio_ponte": {
+   "arq": "amb_rio_ponte.mp3",
+   "ini": 0.1,
+   "fim": 12.1
+  },
+  "amb_mar_ondas": {
+   "arq": "amb_mar_ondas.mp3",
+   "ini": 0.1,
+   "fim": 30.1
+  },
+  "amb_mar_naufragio": {
+   "arq": "amb_mar_naufragio.mp3",
+   "ini": 0.1,
+   "fim": 20.1
+  },
+  "amb_mar_motor": {
+   "arq": "amb_mar_motor.mp3",
+   "ini": 0.1,
+   "fim": 8.1
+  }
+ }
+}

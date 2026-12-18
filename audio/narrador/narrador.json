@@ -1,0 +1,726 @@
+{
+ "voz": "VWdJzsXjwMAUKzc3HfaC",
+ "modelo": "eleven_multilingual_v2",
+ "falas": [
+  {
+   "tipo": "miudo",
+   "txt": "Que MONSTRO! Cuidado para ele não te morder.",
+   "arq": "miudo_1.mp3",
+   "h": "5826439cd8"
+  },
+  {
+   "tipo": "miudo",
+   "txt": "Esse aí cabe numa colher de chá.",
+   "arq": "miudo_2.mp3",
+   "h": "75cfb6d9cf"
+  },
+  {
+   "tipo": "miudo",
+   "txt": "Tira foto, que ninguém vai acreditar.",
+   "arq": "miudo_3.mp3",
+   "h": "eac6af7914"
+  },
+  {
+   "tipo": "miudo",
+   "txt": "O peixe pediu para voltar para a escola.",
+   "arq": "miudo_4.mp3",
+   "h": "0abeeab7d5"
+  },
+  {
+   "tipo": "miudo",
+   "txt": "Orquestra completa para um peixe de bolso!",
+   "arq": "miudo_5.mp3",
+   "h": "14bc639b2a"
+  },
+  {
+   "tipo": "miudo",
+   "txt": "Bonito! Agora só falta ele crescer.",
+   "arq": "miudo_6.mp3",
+   "h": "67d4dfc3eb"
+  },
+  {
+   "tipo": "miudo",
+   "txt": "Esse aí ainda estava na creche.",
+   "arq": "miudo_7.mp3",
+   "h": "019419da60"
+  },
+  {
+   "tipo": "miudo",
+   "txt": "Se juntar mais uns 80, dá uma porção.",
+   "arq": "miudo_8.mp3",
+   "h": "8706bd8e9b"
+  },
+  {
+   "tipo": "miudo",
+   "txt": "Solta, que a mãe dele está procurando.",
+   "arq": "miudo_9.mp3",
+   "h": "12e9e720c3"
+  },
+  {
+   "tipo": "grande",
+   "txt": "A ARQUIBANCADA VAI À LOUCURA!",
+   "arq": "grande_1.mp3",
+   "h": "432b0e8816"
+  },
+  {
+   "tipo": "grande",
+   "txt": "Isso não é peixe, é submarino!",
+   "arq": "grande_2.mp3",
+   "h": "69667869c4"
+  },
+  {
+   "tipo": "grande",
+   "txt": "Chamem a TV, temos um peixão!",
+   "arq": "grande_3.mp3",
+   "h": "d8d09aebf9"
+  },
+  {
+   "tipo": "grande",
+   "txt": "Esse vai direto pro porta-retrato.",
+   "arq": "grande_4.mp3",
+   "h": "d52b973e75"
+  },
+  {
+   "tipo": "grande",
+   "txt": "Agora sim, um peixe de respeito!",
+   "arq": "grande_5.mp3",
+   "h": "37ab9a9d16"
+  },
+  {
+   "tipo": "lixo",
+   "txt": "Reciclar também é pescar.",
+   "arq": "lixo_2.mp3",
+   "h": "ae4d7183af"
+  },
+  {
+   "tipo": "lixo",
+   "txt": "O lago agradece a faxina.",
+   "arq": "lixo_3.mp3",
+   "h": "247f1f7d0c"
+  },
+  {
+   "tipo": "lixo",
+   "txt": "Grilos. Só grilos.",
+   "arq": "lixo_4.mp3",
+   "h": "ff1def8341"
+  },
+  {
+   "tipo": "lixo",
+   "txt": "Item raro: lixo comum.",
+   "arq": "lixo_5.mp3",
+   "h": "293caf4918"
+  },
+  {
+   "tipo": "lixo",
+   "txt": "Parabéns, você limpou a água. O placar não liga.",
+   "arq": "lixo_6.mp3",
+   "h": "9abb8d4f72"
+  },
+  {
+   "tipo": "perdeuGrande",
+   "txt": "Era o peixe da sua vida. ERA.",
+   "arq": "perdeuGrande_1.mp3",
+   "h": "06aa4bc331"
+  },
+  {
+   "tipo": "perdeuGrande",
+   "txt": "Ele vai contar essa história para os netos.",
+   "arq": "perdeuGrande_2.mp3",
+   "h": "915b78e817"
+  },
+  {
+   "tipo": "perdeuGrande",
+   "txt": "Foi embora com a sua dignidade.",
+   "arq": "perdeuGrande_3.mp3",
+   "h": "f0ca291584"
+  },
+  {
+   "tipo": "perdeuGrande",
+   "txt": "Dói, né?",
+   "arq": "perdeuGrande_4.mp3",
+   "h": "fffdeda257"
+  },
+  {
+   "tipo": "perdeuGrande",
+   "txt": "E lá se vai o motivo da sua felicidade.",
+   "arq": "perdeuGrande_5.mp3",
+   "h": "209008c0fa"
+  },
+  {
+   "tipo": "perdeuGrande",
+   "txt": "O peixe fez a parte dele. Você que não fez a sua.",
+   "arq": "perdeuGrande_6.mp3",
+   "h": "6483fbe1fa"
+  },
+  {
+   "tipo": "perdeuGrande",
+   "txt": "Segundo o pescador, tinha uns 200 quilos.",
+   "arq": "perdeuGrande_7.mp3",
+   "h": "3737dac439"
+  },
+  {
+   "tipo": "perdeuGrande",
+   "txt": "Ele mandou um beijo e foi embora.",
+   "arq": "perdeuGrande_8.mp3",
+   "h": "33d32e3249"
+  },
+  {
+   "tipo": "arrebentou",
+   "txt": "A linha pediu demissão.",
+   "arq": "arrebentou_1.mp3",
+   "h": "17f76c741b"
+  },
+  {
+   "tipo": "arrebentou",
+   "txt": "Força demais, pescador.",
+   "arq": "arrebentou_2.mp3",
+   "h": "f0c370dbab"
+  },
+  {
+   "tipo": "arrebentou",
+   "txt": "Ploc. Só isso.",
+   "arq": "arrebentou_3.mp3",
+   "h": "a9a98ccec0"
+  },
+  {
+   "tipo": "arrebentou",
+   "txt": "A linha não aguentou a pressão. Igual ao pescador.",
+   "arq": "arrebentou_4.mp3",
+   "h": "959230aa9a"
+  },
+  {
+   "tipo": "arrebentou",
+   "txt": "Linha nova, mesma falta de jeito.",
+   "arq": "arrebentou_5.mp3",
+   "h": "a9f5d6c6b6"
+  },
+  {
+   "tipo": "lider",
+   "txt": "{n} assumiu a liderança!",
+   "arq": "lider_1.mp3",
+   "h": "c7eb228056"
+  },
+  {
+   "tipo": "lider",
+   "txt": "{n} está voando no placar!",
+   "arq": "lider_2.mp3",
+   "h": "12c12888d6"
+  },
+  {
+   "tipo": "lider",
+   "txt": "Olha o {n} lá na frente!",
+   "arq": "lider_3.mp3",
+   "h": "550c52a429"
+  },
+  {
+   "tipo": "lider",
+   "txt": "Temos um novo líder e o resto da galera questionando a amizade.",
+   "arq": "lider_4.mp3",
+   "h": "b78c3628fb"
+  },
+  {
+   "tipo": "lider",
+   "txt": "Já pode começar a inventar desculpas, rapaziada.",
+   "arq": "lider_5.mp3",
+   "h": "1e88ce7593"
+  },
+  {
+   "tipo": "liderEu",
+   "txt": "Você está na frente! Não vacila.",
+   "arq": "liderEu_1.mp3",
+   "h": "a690b3a16e"
+  },
+  {
+   "tipo": "liderEu",
+   "txt": "Você lidera. Os outros estão de olho.",
+   "arq": "liderEu_2.mp3",
+   "h": "fc0bae3bd6"
+  },
+  {
+   "tipo": "liderEu",
+   "txt": "Aproveita, que liderança aqui dura pouco.",
+   "arq": "liderEu_3.mp3",
+   "h": "9568044d22"
+  },
+  {
+   "tipo": "empurrao",
+   "txt": "Sabotagem descarada!",
+   "arq": "empurrao_1.mp3",
+   "h": "b8b2dc949b"
+  },
+  {
+   "tipo": "empurrao",
+   "txt": "Isso foi um empurrão ou um abraço apressado?",
+   "arq": "empurrao_2.mp3",
+   "h": "b3c18cdab4"
+  },
+  {
+   "tipo": "empurrao",
+   "txt": "Fair play mandou lembranças.",
+   "arq": "empurrao_3.mp3",
+   "h": "1938377355"
+  },
+  {
+   "tipo": "empurrao",
+   "txt": "A amizade acaba onde começa a competição.",
+   "arq": "empurrao_4.mp3",
+   "h": "b47c3bf101"
+  },
+  {
+   "tipo": "empurrao",
+   "txt": "O VAR está analisando a falta de caráter.",
+   "arq": "empurrao_5.mp3",
+   "h": "1836d97d8e"
+  },
+  {
+   "tipo": "empurrao",
+   "txt": "Foi identificado um indivíduo de índole duvidosa.",
+   "arq": "empurrao_6.mp3",
+   "h": "e958bdee7d"
+  },
+  {
+   "tipo": "tchibum",
+   "txt": "Mergulho nota 10. A roupa, nota 0.",
+   "arq": "tchibum_1.mp3",
+   "h": "986444a6bb"
+  },
+  {
+   "tipo": "tchibum",
+   "txt": "O pescador virou isca.",
+   "arq": "tchibum_2.mp3",
+   "h": "ee80e9691f"
+  },
+  {
+   "tipo": "tchibum",
+   "txt": "Tchibum! Os peixes riram.",
+   "arq": "tchibum_3.mp3",
+   "h": "338eebb5b1"
+  },
+  {
+   "tipo": "tchibum",
+   "txt": "Pescador ao mar! Repito: pescador ao mar!",
+   "arq": "tchibum_4.mp3",
+   "h": "32351b86e9"
+  },
+  {
+   "tipo": "tchibum",
+   "txt": "Afinal, quem pescou quem?",
+   "arq": "tchibum_5.mp3",
+   "h": "e91a5aa6aa"
+  },
+  {
+   "tipo": "parado",
+   "txt": "Os peixes estão com saudade de você.",
+   "arq": "parado_1.mp3",
+   "h": "d09d9781ff"
+  },
+  {
+   "tipo": "parado",
+   "txt": "Alô? Tem alguém pescando aí?",
+   "arq": "parado_2.mp3",
+   "h": "07b92e4def"
+  },
+  {
+   "tipo": "parado",
+   "txt": "Esse anzol está de férias?",
+   "arq": "parado_3.mp3",
+   "h": "9c55185ccf"
+  },
+  {
+   "tipo": "parado",
+   "txt": "Até a boia dormiu.",
+   "arq": "parado_4.mp3",
+   "h": "a8a5c67796"
+  },
+  {
+   "tipo": "parado",
+   "txt": "Nosso participante está fazendo uma bela simulação de decoração.",
+   "arq": "parado_5.mp3",
+   "h": "0b99070c0c"
+  },
+  {
+   "tipo": "parado",
+   "txt": "Talvez seja interessante colocar uma isca.",
+   "arq": "parado_6.mp3",
+   "h": "861b0bfd5f"
+  },
+  {
+   "tipo": "parado",
+   "txt": "Ele veio pela paisagem.",
+   "arq": "parado_7.mp3",
+   "h": "4c0f64b8b2"
+  },
+  {
+   "tipo": "demora",
+   "txt": "Os peixes estão em reunião. Volte mais tarde.",
+   "arq": "demora_1.mp3",
+   "h": "cbd7ee16bc"
+  },
+  {
+   "tipo": "demora",
+   "txt": "Essa boia já está criando raiz.",
+   "arq": "demora_2.mp3",
+   "h": "f7463e65d6"
+  },
+  {
+   "tipo": "demora",
+   "txt": "Paciência é uma virtude. Peixe também seria.",
+   "arq": "demora_3.mp3",
+   "h": "3ee030a13c"
+  },
+  {
+   "tipo": "demora",
+   "txt": "Será que tem isca nesse anzol?",
+   "arq": "demora_4.mp3",
+   "h": "f680fdb963"
+  },
+  {
+   "tipo": "brigaLonga",
+   "txt": "Essa briga já virou novela.",
+   "arq": "brigaLonga_1.mp3",
+   "h": "66e9dfb71c"
+  },
+  {
+   "tipo": "brigaLonga",
+   "txt": "Quem cansa primeiro: você ou o peixe?",
+   "arq": "brigaLonga_2.mp3",
+   "h": "4636514e5c"
+  },
+  {
+   "tipo": "brigaLonga",
+   "txt": "Puxa! Ou pede ajuda aos universitários.",
+   "arq": "brigaLonga_3.mp3",
+   "h": "1d946c41da"
+  },
+  {
+   "tipo": "inicio",
+   "txt": "Valendo! Que vença o menos pior.",
+   "arq": "inicio_1.mp3",
+   "h": "d95511f482"
+  },
+  {
+   "tipo": "inicio",
+   "txt": "Linhas na água, desculpas no bolso. Começou!",
+   "arq": "inicio_2.mp3",
+   "h": "4b9d2962b8"
+  },
+  {
+   "tipo": "inicio",
+   "txt": "Atenção, pescadores: os peixes já foram avisados.",
+   "arq": "inicio_3.mp3",
+   "h": "b23f0bdc05"
+  },
+  {
+   "tipo": "inicio",
+   "txt": "Começou a pescaria! A amizade termina aqui.",
+   "arq": "inicio_4.mp3",
+   "h": "7a09298243"
+  },
+  {
+   "tipo": "metadeLago",
+   "txt": "Metade do lago já foi pro balde! Faltam 40 peixes.",
+   "arq": "metadeLago_1.mp3",
+   "h": "d4269d3b4a"
+  },
+  {
+   "tipo": "metadeLago",
+   "txt": "Só restam 40 peixes no lago. Os outros estão em pânico.",
+   "arq": "metadeLago_2.mp3",
+   "h": "1f5a093f82"
+  },
+  {
+   "tipo": "metadeRio",
+   "txt": "Metade do rio já foi pro balde! Faltam 50 peixes.",
+   "arq": "metadeRio_1.mp3",
+   "h": "273944fd5d"
+  },
+  {
+   "tipo": "metadeRio",
+   "txt": "Só restam 50 peixes no rio. Os outros estão em pânico.",
+   "arq": "metadeRio_2.mp3",
+   "h": "0fd8a62606"
+  },
+  {
+   "tipo": "metadeMar",
+   "txt": "Metade do mar já foi pro balde! Faltam 60 peixes.",
+   "arq": "metadeMar_1.mp3",
+   "h": "a7f41d5935"
+  },
+  {
+   "tipo": "metadeMar",
+   "txt": "Só restam 60 peixes no mar. Os outros estão em pânico.",
+   "arq": "metadeMar_2.mp3",
+   "h": "bc1111df74"
+  },
+  {
+   "tipo": "reta",
+   "txt": "Reta final! Só restam 10 peixes!",
+   "arq": "reta_1.mp3",
+   "h": "929daeb8ae"
+  },
+  {
+   "tipo": "reta",
+   "txt": "Faltam 10 peixes! Agora é tudo ou nada.",
+   "arq": "reta_2.mp3",
+   "h": "1eaec2b160"
+  },
+  {
+   "tipo": "reta",
+   "txt": "Últimos 10 peixes. Respira, mira e reza.",
+   "arq": "reta_3.mp3",
+   "h": "79c523ac25"
+  },
+  {
+   "tipo": "fimEu",
+   "txt": "Acabou! E a vitória é sua. Agora aguenta a fama.",
+   "arq": "fimEu_1.mp3",
+   "h": "40e6b84d88"
+  },
+  {
+   "tipo": "fimEu",
+   "txt": "Fim de jogo! Você venceu. Os outros vão pedir revanche.",
+   "arq": "fimEu_2.mp3",
+   "h": "7cecd09aef"
+  },
+  {
+   "tipo": "fim",
+   "txt": "Acabaram os peixes! Quem perdeu já pode culpar a vara.",
+   "arq": "fim_1.mp3",
+   "h": "c542409d1f"
+  },
+  {
+   "tipo": "fim",
+   "txt": "Fim de partida! Agora todo mundo vai dizer que o maior escapou.",
+   "arq": "fim_2.mp3",
+   "h": "e5c8ae5e33"
+  },
+  {
+   "tipo": "fim",
+   "txt": "Acabou! Os peixes agradecem a visita.",
+   "arq": "fim_3.mp3",
+   "h": "0b29d6af9b"
+  },
+  {
+   "tipo": "chefeKraken",
+   "txt": "Tem algo GRANDE se mexendo debaixo d'água... e não é peixe.",
+   "arq": "chefeKraken_1.mp3",
+   "h": "56fe2bd4ba"
+  },
+  {
+   "tipo": "chefeKraken",
+   "txt": "KRAKEN! Pistolas d'água, galera, agora é sério!",
+   "arq": "chefeKraken_2.mp3",
+   "h": "85c34b4a9f"
+  },
+  {
+   "tipo": "chefeKraken",
+   "txt": "Polvo gigante à vista! Alguém trouxe o limão?",
+   "arq": "chefeKraken_3.mp3",
+   "h": "0fc6e3a448"
+  },
+  {
+   "tipo": "chefeSucuri",
+   "txt": "A sucuri abraçou a ponte. Abraço de sucuri não é carinho.",
+   "arq": "chefeSucuri_1.mp3",
+   "h": "8bc36d6a77"
+  },
+  {
+   "tipo": "chefeSucuri",
+   "txt": "Cobra gigante na ponte! Quem tem medo, segura na corda.",
+   "arq": "chefeSucuri_2.mp3",
+   "h": "38919cfb99"
+  },
+  {
+   "tipo": "chefeSucuri",
+   "txt": "Tem algo GRANDE se mexendo debaixo d'água... e não é peixe.",
+   "arq": "chefeSucuri_3.mp3",
+   "h": "56fe2bd4ba"
+  },
+  {
+   "tipo": "chefeBagre",
+   "txt": "O Bagre-rei acordou. Cuidado com os bigodes!",
+   "arq": "chefeBagre_1.mp3",
+   "h": "1b9f658549"
+  },
+  {
+   "tipo": "chefeBagre",
+   "txt": "Olha o tamanho desse bigode! Mira na boca, gênio!",
+   "arq": "chefeBagre_2.mp3",
+   "h": "ce27f0bfef"
+  },
+  {
+   "tipo": "chefeBagre",
+   "txt": "Tem algo GRANDE se mexendo debaixo d'água... e não é peixe.",
+   "arq": "chefeBagre_3.mp3",
+   "h": "56fe2bd4ba"
+  },
+  {
+   "tipo": "chefeVenceu",
+   "txt": "Vencido! Baú de moedas pra todo mundo!",
+   "arq": "chefeVenceu_1.mp3",
+   "h": "ca6ced32b6"
+  },
+  {
+   "tipo": "chefeVenceu",
+   "txt": "Derrotado na base do esguicho. Que humilhação para ele.",
+   "arq": "chefeVenceu_2.mp3",
+   "h": "09698b2bcd"
+  },
+  {
+   "tipo": "chefeFugiu",
+   "txt": "Ele fugiu... levou o orgulho de vocês junto.",
+   "arq": "chefeFugiu_1.mp3",
+   "h": "2e3c160874"
+  },
+  {
+   "tipo": "chefeFugiu",
+   "txt": "Foi embora rindo. E com razão.",
+   "arq": "chefeFugiu_2.mp3",
+   "h": "066af7a769"
+  },
+  {
+   "tipo": "chefeTapa",
+   "txt": "Olha o tentáculo! Sai da frente!",
+   "arq": "chefeTapa_1.mp3",
+   "h": "ae1dd04203"
+  },
+  {
+   "tipo": "chefeTapa",
+   "txt": "Tapa de tentáculo! Bofetada com ventosa.",
+   "arq": "chefeTapa_2.mp3",
+   "h": "088efdcf4f"
+  },
+  {
+   "tipo": "chefeTapa",
+   "txt": "O Kraken está distribuindo tapas de graça.",
+   "arq": "chefeTapa_3.mp3",
+   "h": "54d65d7d42"
+  },
+  {
+   "tipo": "chefeTinta",
+   "txt": "Tinta de polvo! Alguém traz um lencinho?",
+   "arq": "chefeTinta_1.mp3",
+   "h": "bf0aae40cd"
+  },
+  {
+   "tipo": "chefeTinta",
+   "txt": "Jato de tinta! Agora todo mundo virou desenho.",
+   "arq": "chefeTinta_2.mp3",
+   "h": "f093c068c5"
+  },
+  {
+   "tipo": "chefeTinta",
+   "txt": "O Kraken cuspiu tinta. Que falta de educação.",
+   "arq": "chefeTinta_3.mp3",
+   "h": "c58d5a049a"
+  },
+  {
+   "tipo": "chefeAperta",
+   "txt": "A sucuri está apertando a ponte! Segura na corda!",
+   "arq": "chefeAperta_1.mp3",
+   "h": "471a2308d5"
+  },
+  {
+   "tipo": "chefeAperta",
+   "txt": "A ponte está rangendo... isso não é bom sinal.",
+   "arq": "chefeAperta_2.mp3",
+   "h": "cb0f52f2a9"
+  },
+  {
+   "tipo": "chefeAperta",
+   "txt": "Abraço de sucuri: a ponte não pediu.",
+   "arq": "chefeAperta_3.mp3",
+   "h": "c64c13c20b"
+  },
+  {
+   "tipo": "chefeBote",
+   "txt": "Bote da sucuri! Sai daí!",
+   "arq": "chefeBote_1.mp3",
+   "h": "c3f53231ff"
+  },
+  {
+   "tipo": "chefeBote",
+   "txt": "Ela deu o bote! Quem piscou, perdeu.",
+   "arq": "chefeBote_2.mp3",
+   "h": "20999e7987"
+  },
+  {
+   "tipo": "chefeBote",
+   "txt": "Boca grande, problema grande.",
+   "arq": "chefeBote_3.mp3",
+   "h": "376cddc09b"
+  },
+  {
+   "tipo": "chefeBigode",
+   "txt": "Bigodada! Pula, pula!",
+   "arq": "chefeBigode_1.mp3",
+   "h": "2cc42c132d"
+  },
+  {
+   "tipo": "chefeBigode",
+   "txt": "Lá vem o bigode! Quem não pular vai nadar.",
+   "arq": "chefeBigode_2.mp3",
+   "h": "a94df48b36"
+  },
+  {
+   "tipo": "chefeBigode",
+   "txt": "O Bagre-rei passou o bigode no píer. Limpeza geral.",
+   "arq": "chefeBigode_3.mp3",
+   "h": "0b915a9f36"
+  },
+  {
+   "tipo": "chefeRalo",
+   "txt": "O Bagre-rei virou ralo! Segura a boia!",
+   "arq": "chefeRalo_1.mp3",
+   "h": "f57b39a1de"
+  },
+  {
+   "tipo": "chefeRalo",
+   "txt": "Redemoinho! Ele está sugando o lago inteiro.",
+   "arq": "chefeRalo_2.mp3",
+   "h": "d9f37bf7cb"
+  },
+  {
+   "tipo": "chefeRalo",
+   "txt": "Boca aberta! Agora, jato lá dentro!",
+   "arq": "chefeRalo_3.mp3",
+   "h": "2d8a187ad9"
+  },
+  {
+   "tipo": "chefeLevouEu",
+   "txt": "Você levou essa! Levanta e revida!",
+   "arq": "chefeLevouEu_1.mp3",
+   "h": "26d9ada84d"
+  },
+  {
+   "tipo": "chefeLevouEu",
+   "txt": "Essa doeu até aqui.",
+   "arq": "chefeLevouEu_2.mp3",
+   "h": "045587067a"
+  },
+  {
+   "tipo": "chefeLevouEu",
+   "txt": "Molhado, humilhado, mas vivo.",
+   "arq": "chefeLevouEu_3.mp3",
+   "h": "abf83c1e1c"
+  },
+  {
+   "tipo": "chefeLevou",
+   "txt": "Esse levou na cara!",
+   "arq": "chefeLevou_1.mp3",
+   "h": "6a4ce5b48c"
+  },
+  {
+   "tipo": "chefeLevou",
+   "txt": "Ai! Esse vai sentir amanhã.",
+   "arq": "chefeLevou_2.mp3",
+   "h": "c8226d6f69"
+  },
+  {
+   "tipo": "chefeLevou",
+   "txt": "Derrubaram um! Alguém vinga ele!",
+   "arq": "chefeLevou_3.mp3",
+   "h": "d34ba52928"
+  }
+ ]
+}
